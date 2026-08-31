@@ -4,12 +4,13 @@ const ORDER: VerificationIssue['code'][] = ['INVALID_INPUT', 'BLACKOUT_CONFLICT'
 
 export function verifyPlan(goal: PlanningGoal, sessions: PlanSession[]): VerificationIssue[] {
   const issues: VerificationIssue[] = [];
+  const activeSessions = sessions.filter((session) => session.status !== 'missed');
   const blackouts = new Set(goal.blackoutDates);
   const capacity = new Map(goal.availability.map((day) => [day.date, blackouts.has(day.date) ? 0 : day.minutes]));
   const usedByDate = new Map<string, number>();
   const pagesByItem = new Map<string, number>();
 
-  for (const session of sessions) {
+  for (const session of activeSessions) {
     usedByDate.set(session.date, (usedByDate.get(session.date) ?? 0) + session.estimatedMinutes);
     pagesByItem.set(session.itemId, (pagesByItem.get(session.itemId) ?? 0) + session.pages);
     if (blackouts.has(session.date)) issues.push({ code: 'BLACKOUT_CONFLICT', severity: 'blocking', message: `A session is scheduled on blackout date ${session.date}.`, evidence: { date: session.date, sessionId: session.id } });

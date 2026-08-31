@@ -1,0 +1,8 @@
+import { Clock3 } from 'lucide-react';
+import type { PlanProposal } from '@/domain/types';
+
+export function PlanCalendar({ proposal }: { proposal: PlanProposal }) {
+  const itemById = new Map(proposal.goal.items.map((item) => [item.id, item]));
+  const byDate = proposal.sessions.reduce<Record<string, typeof proposal.sessions>>((groups, session) => { (groups[session.date] ??= []).push(session); return groups; }, {});
+  return <div className="grid gap-4">{Object.entries(byDate).sort(([left], [right]) => left.localeCompare(right)).map(([date, sessions]) => <article key={date} className="rounded-2xl border border-border bg-surface p-5"><div className="flex items-center justify-between gap-4"><h3 className="font-sans text-lg font-extrabold">{new Date(`${date}T12:00:00`).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' })}</h3><span className="flex items-center gap-1 text-sm font-bold text-text-muted"><Clock3 className="h-4 w-4" />{sessions.filter((session) => session.status !== 'missed').reduce((sum, session) => sum + session.estimatedMinutes, 0)} min</span></div><div className="mt-4 space-y-2">{sessions.map((session) => <div key={session.id} className={`flex items-center justify-between gap-4 rounded-xl p-3 ${session.status === 'missed' ? 'bg-danger/10 line-through' : 'bg-surface-2'}`}><span><span className="block font-bold">{itemById.get(session.itemId)?.title ?? 'Reading item'}</span><span className="text-sm text-text-muted">{session.status}</span></span><span className="whitespace-nowrap font-extrabold">{session.pages} pages</span></div>)}</div></article>)}</div>;
+}
