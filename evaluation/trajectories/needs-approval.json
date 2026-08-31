@@ -1,0 +1,150 @@
+[
+  {
+    "id": "event-to8vq2",
+    "runId": "run-v6j6ob",
+    "index": 0,
+    "phase": "observation",
+    "label": "Goal received",
+    "summary": "Captured the declared reading goal and constraints.",
+    "payload": {
+      "seed": "seed-amara-12"
+    },
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "event-3dkirs",
+    "runId": "run-v6j6ob",
+    "index": 1,
+    "phase": "tool_call",
+    "label": "Normalize goal",
+    "summary": "Validating dates, page counts, availability, and limits.",
+    "payload": {},
+    "createdAt": "2026-01-01T00:00:01.000Z"
+  },
+  {
+    "id": "event-1y69abk",
+    "runId": "run-v6j6ob",
+    "index": 2,
+    "phase": "tool_result",
+    "label": "Workload estimated",
+    "summary": "Compared required work with declared reading time.",
+    "payload": {
+      "requiredPages": 610,
+      "requiredMinutes": 1239,
+      "availableMinutes": 720
+    },
+    "createdAt": "2026-01-01T00:00:02.000Z"
+  },
+  {
+    "id": "event-beyee6",
+    "runId": "run-v6j6ob",
+    "index": 3,
+    "phase": "tool_call",
+    "label": "Allocate sessions",
+    "summary": "Building a deterministic, constraint-aware draft.",
+    "payload": {
+      "goalId": "goal-amara"
+    },
+    "createdAt": "2026-01-01T00:00:03.000Z"
+  },
+  {
+    "id": "event-k6qhif",
+    "runId": "run-v6j6ob",
+    "index": 4,
+    "phase": "verification",
+    "label": "Draft verified",
+    "summary": "Found 2 blocking issue(s).",
+    "payload": {
+      "issues": [
+        {
+          "code": "UNALLOCATED_PAGES",
+          "severity": "blocking",
+          "message": "16 required pages of Systems Thinking for Exams are not scheduled.",
+          "evidence": {
+            "itemId": "amara-systems",
+            "pages": 16
+          }
+        },
+        {
+          "code": "UNALLOCATED_PAGES",
+          "severity": "blocking",
+          "message": "290 required pages of Applied Practice Review are not scheduled.",
+          "evidence": {
+            "itemId": "amara-practice",
+            "pages": 290
+          }
+        }
+      ]
+    },
+    "createdAt": "2026-01-01T00:00:04.000Z"
+  },
+  {
+    "id": "event-bvyban",
+    "runId": "run-v6j6ob",
+    "index": 5,
+    "phase": "decision",
+    "label": "Repair draft",
+    "summary": "A bounded repair pass will rebalance the proposal without silently changing the goal.",
+    "payload": {},
+    "createdAt": "2026-01-01T00:00:05.000Z"
+  },
+  {
+    "id": "event-1m9p1qh",
+    "runId": "run-v6j6ob",
+    "index": 6,
+    "phase": "verification",
+    "label": "Repair verified",
+    "summary": "Repair left 2 blocking issue(s).",
+    "payload": {
+      "issues": [
+        {
+          "code": "UNALLOCATED_PAGES",
+          "severity": "blocking",
+          "message": "16 required pages of Systems Thinking for Exams are not scheduled.",
+          "evidence": {
+            "itemId": "amara-systems",
+            "pages": 16
+          }
+        },
+        {
+          "code": "UNALLOCATED_PAGES",
+          "severity": "blocking",
+          "message": "290 required pages of Applied Practice Review are not scheduled.",
+          "evidence": {
+            "itemId": "amara-practice",
+            "pages": 290
+          }
+        }
+      ]
+    },
+    "createdAt": "2026-01-01T00:00:06.000Z"
+  },
+  {
+    "id": "event-14bd1tl",
+    "runId": "run-v6j6ob",
+    "index": 7,
+    "phase": "decision",
+    "label": "Alternatives proposed",
+    "summary": "The original goal is infeasible; goal-changing options require a human choice.",
+    "payload": {
+      "alternativeIds": [
+        "alternative-1mdj4qq",
+        "alternative-k4qcu2",
+        "alternative-1c528uw"
+      ]
+    },
+    "createdAt": "2026-01-01T00:00:07.000Z"
+  },
+  {
+    "id": "event-fkxkho",
+    "runId": "run-v6j6ob",
+    "index": 8,
+    "phase": "human_checkpoint",
+    "label": "Approval required",
+    "summary": "No plan is persisted until the reader explicitly approves this exact proposal or alternative.",
+    "payload": {
+      "proposalId": "proposal-17dnz0w"
+    },
+    "createdAt": "2026-01-01T00:00:08.000Z"
+  }
+]

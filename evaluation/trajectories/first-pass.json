@@ -1,0 +1,74 @@
+[
+  {
+    "id": "event-1pphl1m",
+    "runId": "run-m9zp4o",
+    "index": 0,
+    "phase": "observation",
+    "label": "Goal received",
+    "summary": "Captured the declared reading goal and constraints.",
+    "payload": {
+      "seed": "seed-01"
+    },
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "event-w882go",
+    "runId": "run-m9zp4o",
+    "index": 1,
+    "phase": "tool_call",
+    "label": "Normalize goal",
+    "summary": "Validating dates, page counts, availability, and limits.",
+    "payload": {},
+    "createdAt": "2026-01-01T00:00:01.000Z"
+  },
+  {
+    "id": "event-dz9ptc",
+    "runId": "run-m9zp4o",
+    "index": 2,
+    "phase": "tool_result",
+    "label": "Workload estimated",
+    "summary": "Compared required work with declared reading time.",
+    "payload": {
+      "requiredPages": 90,
+      "requiredMinutes": 180,
+      "availableMinutes": 185
+    },
+    "createdAt": "2026-01-01T00:00:02.000Z"
+  },
+  {
+    "id": "event-g8eocu",
+    "runId": "run-m9zp4o",
+    "index": 3,
+    "phase": "tool_call",
+    "label": "Allocate sessions",
+    "summary": "Building a deterministic, constraint-aware draft.",
+    "payload": {
+      "goalId": "goal-01"
+    },
+    "createdAt": "2026-01-01T00:00:03.000Z"
+  },
+  {
+    "id": "event-m15y3b",
+    "runId": "run-m9zp4o",
+    "index": 4,
+    "phase": "verification",
+    "label": "Draft verified",
+    "summary": "Found 0 blocking issue(s).",
+    "payload": {
+      "issues": []
+    },
+    "createdAt": "2026-01-01T00:00:04.000Z"
+  },
+  {
+    "id": "event-7kd549",
+    "runId": "run-m9zp4o",
+    "index": 5,
+    "phase": "human_checkpoint",
+    "label": "Approval required",
+    "summary": "No plan is persisted until the reader explicitly approves this exact proposal or alternative.",
+    "payload": {
+      "proposalId": "proposal-1chypc7"
+    },
+    "createdAt": "2026-01-01T00:00:05.000Z"
+  }
+]

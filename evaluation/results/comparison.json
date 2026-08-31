@@ -1,0 +1,530 @@
+{
+  "generatedBy": "npm run evaluate",
+  "primaryMetric": "Verified plan success: zero blocking verifier issues and exact deterministic replay.",
+  "methodology": "Baseline and agent receive the same normalized goal. Invalid input is reported separately. Goal-changing agent alternatives count as one human edit and are approved deterministically for offline evaluation.",
+  "summary": {
+    "totalCases": 12,
+    "validCases": 11,
+    "invalidCases": 1,
+    "baselineVerifiedPlans": 5,
+    "agentVerifiedPlans": 11,
+    "baselineVerifiedRate": 0.45454545454545453,
+    "agentVerifiedRate": 1,
+    "baselineBlockingViolations": 32,
+    "agentBlockingViolations": 0,
+    "agentGoalChangesRequiringApproval": 2,
+    "replayRate": 1
+  },
+  "cases": [
+    {
+      "caseId": "case-01-even-short-book",
+      "title": "Short book, even availability",
+      "challenge": false,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-1cvmq1q",
+        "status": "violations",
+        "metrics": {
+          "verifiedPlanSuccess": false,
+          "blockingViolations": 1,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 1,
+          "estimatedHumanEdits": 1,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [
+          "OVER_CAPACITY"
+        ],
+        "selectedAlternative": null,
+        "outputDigest": "digest-16gq53u"
+      },
+      "agent": {
+        "inputDigest": "digest-1cvmq1q",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-1i9onup"
+      }
+    },
+    {
+      "caseId": "case-02-mixed-difficulty",
+      "title": "Two books with different difficulty",
+      "challenge": false,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-133i88f",
+        "status": "violations",
+        "metrics": {
+          "verifiedPlanSuccess": false,
+          "blockingViolations": 5,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 22,
+          "estimatedHumanEdits": 5,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY"
+        ],
+        "selectedAlternative": null,
+        "outputDigest": "digest-65z2vz"
+      },
+      "agent": {
+        "inputDigest": "digest-133i88f",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-6lul8j"
+      }
+    },
+    {
+      "caseId": "case-03-weekend-only",
+      "title": "Weekend-only reader",
+      "challenge": false,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-1f8gan0",
+        "status": "verified",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-1ydygvf"
+      },
+      "agent": {
+        "inputDigest": "digest-1f8gan0",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-1kmbl4q"
+      }
+    },
+    {
+      "caseId": "case-04-blackout-dates",
+      "title": "Blackout dates inside the schedule",
+      "challenge": false,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-30h60z",
+        "status": "verified",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-13x39yq"
+      },
+      "agent": {
+        "inputDigest": "digest-30h60z",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-1qvbdkw"
+      }
+    },
+    {
+      "caseId": "case-05-impossible-deadline",
+      "title": "Impossible deadline",
+      "challenge": true,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-iwlbgd",
+        "status": "violations",
+        "metrics": {
+          "verifiedPlanSuccess": false,
+          "blockingViolations": 6,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 837,
+          "estimatedHumanEdits": 6,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "SESSION_TOO_LONG",
+          "SESSION_TOO_LONG",
+          "SESSION_TOO_LONG"
+        ],
+        "selectedAlternative": null,
+        "outputDigest": "digest-j5c421"
+      },
+      "agent": {
+        "inputDigest": "digest-iwlbgd",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 1,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": "alternative-vfnmn5",
+        "outputDigest": "digest-fgspin"
+      }
+    },
+    {
+      "caseId": "case-06-session-cap",
+      "title": "Strict maximum session",
+      "challenge": false,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-1m44cml",
+        "status": "violations",
+        "metrics": {
+          "verifiedPlanSuccess": false,
+          "blockingViolations": 4,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 4,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [
+          "SESSION_TOO_LONG",
+          "SESSION_TOO_LONG",
+          "SESSION_TOO_LONG",
+          "SESSION_TOO_LONG"
+        ],
+        "selectedAlternative": null,
+        "outputDigest": "digest-6yyzz"
+      },
+      "agent": {
+        "inputDigest": "digest-1m44cml",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-vb4ap1"
+      }
+    },
+    {
+      "caseId": "case-07-partial-book",
+      "title": "Partially completed book",
+      "challenge": false,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-1pkte6e",
+        "status": "verified",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-14y0p4k"
+      },
+      "agent": {
+        "inputDigest": "digest-1pkte6e",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-1192mja"
+      }
+    },
+    {
+      "caseId": "case-08-invalid-availability",
+      "title": "No usable availability",
+      "challenge": true,
+      "valid": false,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-16fcvgs",
+        "status": "rejected_invalid_input",
+        "metrics": {
+          "verifiedPlanSuccess": false,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [
+          "INVALID_INPUT"
+        ],
+        "selectedAlternative": null,
+        "outputDigest": "digest-x0xxgk"
+      },
+      "agent": {
+        "inputDigest": "digest-16fcvgs",
+        "status": "failed",
+        "metrics": {
+          "verifiedPlanSuccess": false,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [
+          "INVALID_INPUT"
+        ],
+        "selectedAlternative": null,
+        "outputDigest": "digest-x0xxgk"
+      }
+    },
+    {
+      "caseId": "case-09-month-boundary",
+      "title": "Schedule across a month boundary",
+      "challenge": false,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-1c6n5jc",
+        "status": "verified",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-1xbh81g"
+      },
+      "agent": {
+        "inputDigest": "digest-1c6n5jc",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-1pb4s9"
+      }
+    },
+    {
+      "caseId": "case-10-missed-session",
+      "title": "Missed-session recovery",
+      "challenge": true,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-1wjnk5f",
+        "status": "verified",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-bqzf2j"
+      },
+      "agent": {
+        "inputDigest": "digest-1wjnk5f",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-tvjadg"
+      }
+    },
+    {
+      "caseId": "case-11-required-and-optional",
+      "title": "Required and optional reading",
+      "challenge": false,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-1iijr0b",
+        "status": "violations",
+        "metrics": {
+          "verifiedPlanSuccess": false,
+          "blockingViolations": 4,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 21,
+          "estimatedHumanEdits": 4,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY"
+        ],
+        "selectedAlternative": null,
+        "outputDigest": "digest-1sftkx1"
+      },
+      "agent": {
+        "inputDigest": "digest-1iijr0b",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 0,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": null,
+        "outputDigest": "digest-zuwpfp"
+      }
+    },
+    {
+      "caseId": "case-12-amara-conflict",
+      "title": "Amara's exam conflict",
+      "challenge": true,
+      "valid": true,
+      "handledAsExpected": true,
+      "baseline": {
+        "inputDigest": "digest-ox1xc",
+        "status": "violations",
+        "metrics": {
+          "verifiedPlanSuccess": false,
+          "blockingViolations": 12,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 530,
+          "estimatedHumanEdits": 12,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY",
+          "OVER_CAPACITY"
+        ],
+        "selectedAlternative": null,
+        "outputDigest": "digest-1827m6g"
+      },
+      "agent": {
+        "inputDigest": "digest-ox1xc",
+        "status": "approved",
+        "metrics": {
+          "verifiedPlanSuccess": true,
+          "blockingViolations": 0,
+          "unallocatedRequiredPages": 0,
+          "overloadMinutes": 0,
+          "estimatedHumanEdits": 1,
+          "replayMatched": true,
+          "executionMs": 0
+        },
+        "issueCodes": [],
+        "selectedAlternative": "alternative-1mdj4qq",
+        "outputDigest": "digest-xwg5b8"
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "type": "recovery_proposal",
+  "sourcePlanId": "proposal-1chypc7",
+  "proposal": {
+    "id": "proposal-fh7f1y",
+    "goalId": "goal-01",
+    "goal": {
+      "id": "goal-01",
+      "readerName": "Nia",
+      "deadline": "2026-09-05",
+      "items": [
+        {
+          "id": "item-01",
+          "title": "The Quiet Map",
+          "totalPages": 90,
+          "remainingPages": 90,
+          "difficulty": "standard",
+          "required": true
+        }
+      ],
+      "pacePagesPerHour": 30,
+      "maxSessionMinutes": 60,
+      "availability": [
+        {
+          "date": "2026-09-01",
+          "minutes": 50
+        },
+        {
+          "date": "2026-09-02",
+          "minutes": 45
+        },
+        {
+          "date": "2026-09-03",
+          "minutes": 45
+        },
+        {
+          "date": "2026-09-04",
+          "minutes": 45
+        }
+      ],
+      "blackoutDates": []
+    },
+    "sessions": [
+      {
+        "id": "session-1wvtf9p",
+        "date": "2026-09-01",
+        "itemId": "item-01",
+        "pages": 25,
+        "estimatedMinutes": 50,
+        "status": "missed"
+      },
+      {
+        "id": "session-ni00t3",
+        "date": "2026-09-02",
+        "itemId": "item-01",
+        "pages": 22,
+        "estimatedMinutes": 44,
+        "status": "approved"
+      },
+      {
+        "id": "session-wyga09",
+        "date": "2026-09-03",
+        "itemId": "item-01",
+        "pages": 22,
+        "estimatedMinutes": 44,
+        "status": "approved"
+      },
+      {
+        "id": "session-1dheyof",
+        "date": "2026-09-04",
+        "itemId": "item-01",
+        "pages": 21,
+        "estimatedMinutes": 42,
+        "status": "approved"
+      },
+      {
+        "id": "session-5soowu",
+        "date": "2026-09-01",
+        "itemId": "item-01",
+        "pages": 25,
+        "estimatedMinutes": 50,
+        "status": "proposed"
+      }
+    ],
+    "issues": [],
+    "rationale": [
+      "Marked the 2026-09-01 session as missed without changing the approved record.",
+      "Reallocated only the missed pages into remaining declared capacity."
+    ],
+    "alternatives": [],
+    "selectedAlternativeId": null,
+    "approvedAt": null
+  }
+}

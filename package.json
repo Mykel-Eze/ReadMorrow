@@ -14,7 +14,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
-    "evaluate": "tsx evaluation/run.ts",
+    "evaluate": "tsx --tsconfig tsconfig.app.json evaluation/run.ts",
     "generate:icons": "node scripts/generate-icons.mjs"
   },
   "dependencies": {
