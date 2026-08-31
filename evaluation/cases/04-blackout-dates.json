@@ -1,0 +1,4 @@
+{
+  "id": "case-04-blackout-dates", "version": 1, "title": "Blackout dates inside the schedule", "seed": "seed-04", "challenge": false, "tags": ["blackout", "repaired"],
+  "goal": { "id": "goal-04", "readerName": "Kofi", "deadline": "2026-09-08", "pacePagesPerHour": 30, "maxSessionMinutes": 60, "items": [{ "id": "item-04", "title": "Decision Notes", "totalPages": 120, "remainingPages": 120, "difficulty": "standard", "required": true }], "availability": [{ "date": "2026-09-01", "minutes": 60 }, { "date": "2026-09-02", "minutes": 60 }, { "date": "2026-09-03", "minutes": 60 }, { "date": "2026-09-04", "minutes": 60 }, { "date": "2026-09-07", "minutes": 60 }, { "date": "2026-09-08", "minutes": 60 }], "blackoutDates": ["2026-09-03", "2026-09-07"] }
+}

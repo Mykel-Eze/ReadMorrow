@@ -1,0 +1,4 @@
+{
+  "id": "case-06-session-cap", "version": 1, "title": "Strict maximum session", "seed": "seed-06", "challenge": false, "tags": ["session_cap"],
+  "goal": { "id": "goal-06", "readerName": "Zuri", "deadline": "2026-09-06", "pacePagesPerHour": 40, "maxSessionMinutes": 25, "items": [{ "id": "item-06", "title": "Fast Foundations", "totalPages": 100, "remainingPages": 100, "difficulty": "light", "required": true }], "availability": [{ "date": "2026-09-01", "minutes": 50 }, { "date": "2026-09-02", "minutes": 50 }, { "date": "2026-09-03", "minutes": 50 }, { "date": "2026-09-04", "minutes": 50 }], "blackoutDates": [] }
+}

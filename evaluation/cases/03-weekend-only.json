@@ -1,0 +1,4 @@
+{
+  "id": "case-03-weekend-only", "version": 1, "title": "Weekend-only reader", "seed": "seed-03", "challenge": false, "tags": ["availability"],
+  "goal": { "id": "goal-03", "readerName": "Mika", "deadline": "2026-09-20", "pacePagesPerHour": 32, "maxSessionMinutes": 90, "items": [{ "id": "item-03", "title": "Small Hours", "totalPages": 180, "remainingPages": 180, "difficulty": "standard", "required": true }], "availability": [{ "date": "2026-09-05", "minutes": 120 }, { "date": "2026-09-06", "minutes": 90 }, { "date": "2026-09-12", "minutes": 120 }, { "date": "2026-09-13", "minutes": 90 }, { "date": "2026-09-19", "minutes": 120 }], "blackoutDates": [] }
+}

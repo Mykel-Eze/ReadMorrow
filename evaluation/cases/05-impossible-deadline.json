@@ -1,0 +1,4 @@
+{
+  "id": "case-05-impossible-deadline", "version": 1, "title": "Impossible deadline", "seed": "seed-05", "challenge": true, "tags": ["needs_approval"],
+  "goal": { "id": "goal-05", "readerName": "Lena", "deadline": "2026-09-03", "pacePagesPerHour": 25, "maxSessionMinutes": 45, "items": [{ "id": "item-05", "title": "The Dense Handbook", "totalPages": 300, "remainingPages": 300, "difficulty": "technical", "required": true }], "availability": [{ "date": "2026-09-01", "minutes": 45 }, { "date": "2026-09-02", "minutes": 45 }, { "date": "2026-09-03", "minutes": 45 }], "blackoutDates": [] }
+}

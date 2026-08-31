@@ -1,0 +1,4 @@
+{
+  "id": "case-09-month-boundary", "version": 1, "title": "Schedule across a month boundary", "seed": "seed-09", "challenge": false, "tags": ["calendar"],
+  "goal": { "id": "goal-09", "readerName": "Ayo", "deadline": "2026-10-03", "pacePagesPerHour": 28, "maxSessionMinutes": 60, "items": [{ "id": "item-09", "title": "Across the Line", "totalPages": 110, "remainingPages": 110, "difficulty": "standard", "required": true }], "availability": [{ "date": "2026-09-28", "minutes": 60 }, { "date": "2026-09-30", "minutes": 60 }, { "date": "2026-10-01", "minutes": 60 }, { "date": "2026-10-03", "minutes": 60 }], "blackoutDates": [] }
+}

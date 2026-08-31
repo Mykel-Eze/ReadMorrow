@@ -1,0 +1,4 @@
+{
+  "id": "case-08-invalid-availability", "version": 1, "title": "No usable availability", "seed": "seed-08", "challenge": true, "tags": ["invalid_input"],
+  "goal": { "id": "goal-08", "readerName": "Sami", "deadline": "2026-09-05", "pacePagesPerHour": 30, "maxSessionMinutes": 45, "items": [{ "id": "item-08", "title": "No Open Window", "totalPages": 60, "remainingPages": 60, "difficulty": "standard", "required": true }], "availability": [{ "date": "2026-09-01", "minutes": 0 }], "blackoutDates": [] }
+}

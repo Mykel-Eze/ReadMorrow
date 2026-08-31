@@ -1,0 +1,4 @@
+{
+  "id": "case-02-mixed-difficulty", "version": 1, "title": "Two books with different difficulty", "seed": "seed-02", "challenge": false, "tags": ["difficulty", "repaired"],
+  "goal": { "id": "goal-02", "readerName": "Tari", "deadline": "2026-09-10", "pacePagesPerHour": 36, "maxSessionMinutes": 60, "items": [{ "id": "item-02a", "title": "Clear Skies", "totalPages": 120, "remainingPages": 100, "difficulty": "light", "required": true }, { "id": "item-02b", "title": "Systems Fieldbook", "totalPages": 150, "remainingPages": 110, "difficulty": "technical", "required": true }], "availability": [{ "date": "2026-09-01", "minutes": 60 }, { "date": "2026-09-02", "minutes": 60 }, { "date": "2026-09-04", "minutes": 60 }, { "date": "2026-09-06", "minutes": 90 }, { "date": "2026-09-08", "minutes": 60 }, { "date": "2026-09-10", "minutes": 60 }], "blackoutDates": [] }
+}

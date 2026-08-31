@@ -1,0 +1,4 @@
+{
+  "id": "case-07-partial-book", "version": 1, "title": "Partially completed book", "seed": "seed-07", "challenge": false, "tags": ["partial"],
+  "goal": { "id": "goal-07", "readerName": "Eli", "deadline": "2026-09-09", "pacePagesPerHour": 30, "maxSessionMinutes": 60, "items": [{ "id": "item-07", "title": "Already Underway", "totalPages": 260, "remainingPages": 80, "difficulty": "standard", "required": true }], "availability": [{ "date": "2026-09-02", "minutes": 60 }, { "date": "2026-09-04", "minutes": 60 }, { "date": "2026-09-06", "minutes": 60 }, { "date": "2026-09-08", "minutes": 60 }], "blackoutDates": [] }
+}
