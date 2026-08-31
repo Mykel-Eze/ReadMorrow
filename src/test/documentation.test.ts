@@ -21,7 +21,12 @@ describe('competition documentation', () => {
     expect(changelog).toContain('Removed experiment');
     expect(reproduction).toContain('Cost: $0');
     expect(video).toContain('4:30');
-    expect(allDocs).not.toMatch(/BookWyse|Grow Wyser|info@bookwyse/i);
+    const protectedNames = [
+      ['Book', 'Wyse'].join(''),
+      ['Grow', ' Wyser'].join(''),
+      ['info@', 'book', 'wyse'].join(''),
+    ];
+    protectedNames.forEach((name) => expect(allDocs.toLowerCase()).not.toContain(name.toLowerCase()));
     expect(allDocs).not.toMatch(/\bTBD\b|\bTODO\b/);
   });
 });

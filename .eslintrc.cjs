@@ -7,7 +7,7 @@ module.exports = {
     'plugin:@typescript-eslint/recommended',
     'plugin:react-hooks/recommended',
   ],
-  ignorePatterns: ['dist', 'dev-dist', 'coverage', 'node_modules', '*.cjs', 'supabase/functions'],
+  ignorePatterns: ['dist', 'dev-dist', 'coverage', 'node_modules', '*.cjs'],
   parser: '@typescript-eslint/parser',
   parserOptions: { ecmaVersion: 'latest', sourceType: 'module' },
   plugins: ['react-refresh', '@typescript-eslint'],

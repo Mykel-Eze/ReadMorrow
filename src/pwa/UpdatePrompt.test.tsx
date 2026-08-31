@@ -50,8 +50,8 @@ describe('UpdatePrompt', () => {
     expect(screen.queryByText(/new version ready/i)).not.toBeInTheDocument();
   });
 
-  it('asks instead of interrupting an open book', () => {
-    window.history.pushState({}, '', '/read/some-book-id');
+  it('asks instead of interrupting an active agent run', () => {
+    window.history.pushState({}, '', '/run/some-run-id');
     const { rerender } = render(<UpdatePrompt />);
     resumeFromBackground();
 

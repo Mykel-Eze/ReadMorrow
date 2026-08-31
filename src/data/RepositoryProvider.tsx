@@ -51,6 +51,7 @@ export function RepositoryProvider({
   return <RepositoryContext.Provider value={value}>{children}</RepositoryContext.Provider>;
 }
 
+// eslint-disable-next-line react-refresh/only-export-components
 export function useRepository() {
   const value = useContext(RepositoryContext);
   if (!value) throw new Error('useRepository must be used inside RepositoryProvider.');
