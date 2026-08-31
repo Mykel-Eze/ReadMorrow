@@ -16,7 +16,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   const { theme, toggleTheme } = useTheme();
   return (
     <div className="min-h-dvh bg-bg text-text">
-      <header className="sticky top-0 z-40 border-b border-border bg-bg/90 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-border bg-bg/90 pt-safe-top backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:px-6">
           <Link to="/" aria-label="ReadMorrow home"><Logo /></Link>
           <nav aria-label="Primary" className="ml-auto hidden items-center gap-1 sm:flex">
