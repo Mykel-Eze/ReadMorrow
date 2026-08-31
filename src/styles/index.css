@@ -1,0 +1,65 @@
+@import './tokens.css';
+/* Self-hosted variable fonts for offline/PWA reliability */
+@import '@fontsource-variable/literata';
+@import '@fontsource-variable/hanken-grotesk';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /*
+   * index.html opts into `viewport-fit=cover` + `black-translucent`, so an iOS
+   * home-screen PWA paints edge-to-edge *under* the status bar and the home
+   * indicator. Every fixed/sticky edge surface must pad itself by these.
+   * Named vars (not raw `env()`) give one override point — which is also how
+   * the e2e suite simulates a notch on Chromium.
+   */
+  :root {
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+    --safe-left: env(safe-area-inset-left, 0px);
+    --safe-right: env(safe-area-inset-right, 0px);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+    min-height: 100dvh;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    @apply font-serif;
+  }
+
+  /* Honor reduced-motion globally */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-accent ring-offset-2 ring-offset-bg;
+  }
+}
+
+@layer components {
+  /* Frosted parchment surface used on cards/sheets */
+  .surface-card {
+    @apply bg-surface border border-border rounded-2xl shadow-soft;
+  }
+}

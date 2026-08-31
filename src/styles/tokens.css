@@ -1,0 +1,74 @@
+/**
+ * ReadMorrow design tokens — single source of color/elevation truth.
+ * Components must use the
+ * semantic Tailwind aliases (bg-surface, text-text, ...) — never raw hex.
+ */
+
+:root,
+[data-theme='dark'] {
+  /* Brand palette */
+  --color-ink: 22 41 31; /* #16291F Ink Forest */
+  --color-evergreen: 39 74 59; /* #274A3B Evergreen */
+  --color-sage: 140 154 124; /* #8C9A7C Sage */
+  --color-sage-light: 167 181 154; /* #A7B59A */
+  --color-sage-mist: 201 210 189; /* #C9D2BD */
+  --color-saffron: 224 162 62; /* #E0A23E Saffron */
+  --color-terracotta: 194 96 60; /* #C2603C Terracotta */
+  --color-parchment: 244 237 223; /* #F4EDDF Parchment */
+  --color-parchment-warm: 251 246 236; /* #FBF6EC */
+  --color-danger: 194 69 47; /* #C2452F */
+
+  /* Semantic — dark (forest) is the default theme */
+  --bg: var(--color-ink);
+  --surface: var(--color-evergreen);
+  --surface-2: 30 58 45; /* #1E3A2D between ink & evergreen */
+  --border: 58 76 64; /* hairline on dark */
+  --text: var(--color-parchment);
+  --text-muted: var(--color-sage-light);
+  --text-on-light: var(--color-ink);
+
+  /* On the dark forest theme the primary action inverts to parchment so it
+     always reads above evergreen surfaces (saffron stays reward-only). */
+  --primary: var(--color-parchment);
+  --primary-fg: var(--color-ink);
+  --accent: var(--color-saffron);
+  --accent-fg: 58 42 14; /* #3A2A0E deep brown for text on saffron */
+  --accent-warm: var(--color-terracotta);
+  --success: var(--color-sage);
+  --warning: var(--color-saffron);
+  --danger: var(--color-danger);
+
+  /* Form fields — recessed below the surface for visible affordance */
+  --field: 17 32 24; /* just below ink */
+  --field-border: 74 96 82; /* #4A6052 */
+
+  /* Logo page strokes: parchment on dark, evergreen on light (brand guide) */
+  --logo-page: var(--color-parchment);
+
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  /* Semantic — light (parchment) reading-friendly theme */
+  --bg: var(--color-parchment);
+  --surface: var(--color-parchment-warm);
+  --surface-2: 234 226 210; /* #EAE2D2 */
+  --border: 220 210 188; /* hairline on light */
+  --text: var(--color-ink);
+  --text-muted: 74 84 64; /* #4A5440 */
+  --text-on-light: var(--color-ink);
+
+  --primary: var(--color-evergreen);
+  --primary-fg: var(--color-parchment);
+  --accent: var(--color-saffron);
+  --accent-fg: 58 42 14;
+  --accent-warm: var(--color-terracotta);
+
+  /* Form fields — white cards on parchment (design system) */
+  --field: 255 255 255;
+  --field-border: 212 203 184; /* #D4CBB8 */
+
+  --logo-page: var(--color-evergreen);
+
+  color-scheme: light;
+}

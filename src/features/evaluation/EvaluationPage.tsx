@@ -1,0 +1,1 @@
+export function EvaluationPage() { return <section className="mx-auto max-w-5xl px-4 py-16"><h1 className="font-serif text-h1 font-semibold">Baseline versus ReadMorrow</h1><p className="mt-4 text-text-muted">Measured results will appear here after the deterministic evaluator runs all twelve cases.</p></section>; }

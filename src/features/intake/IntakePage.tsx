@@ -1,0 +1,1 @@
+export function IntakePage() { return <section className="mx-auto max-w-3xl px-4 py-16"><h1 className="font-serif text-h1 font-semibold">Describe the reading goal</h1><p className="mt-4 text-text-muted">The validated planning form arrives in the next implementation checkpoint.</p></section>; }
