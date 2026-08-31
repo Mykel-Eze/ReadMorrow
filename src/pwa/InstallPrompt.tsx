@@ -42,7 +42,7 @@ export function InstallPrompt() {
         <Logo variant="mark" />
         <div className="min-w-0 flex-1">
           <p className="text-sm font-medium text-text">Install ReadMorrow</p>
-          <p className="text-xs text-text-muted">Add it to your home screen for the full app.</p>
+          <p className="text-xs text-text-muted">Keep the local demo and evidence one tap away.</p>
         </div>
         <button
           type="button"

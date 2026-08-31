@@ -20,7 +20,7 @@ export function UpdatePrompt() {
         <Logo variant="mark" />
         <div className="min-w-0 flex-1">
           <p className="text-sm font-medium text-text">New version ready</p>
-          <p className="text-xs text-text-muted">Refresh to get the latest ReadMorrow.</p>
+          <p className="text-xs text-text-muted">Refresh when you are ready. Active plan work is protected.</p>
         </div>
         <button
           type="button"

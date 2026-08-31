@@ -1,15 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { hasUnsavedText, isReadingRoute, shouldAutoApply } from './updatePolicy';
+import { hasUnsavedText, isProtectedWorkflowRoute, shouldAutoApply } from './updatePolicy';
 
 describe('shouldAutoApply', () => {
-  const base = { resumedFromBackground: true, isReading: false, hasUnsavedText: false };
+  const base = { resumedFromBackground: true, isProtectedWorkflow: false, hasUnsavedText: false };
 
   it('applies silently when the app was just resumed and nothing is at stake', () => {
     expect(shouldAutoApply(base)).toBe(true);
   });
 
   it('never interrupts an open book', () => {
-    expect(shouldAutoApply({ ...base, isReading: true })).toBe(false);
+    expect(shouldAutoApply({ ...base, isProtectedWorkflow: true })).toBe(false);
   });
 
   it('never discards text the user has typed', () => {
@@ -21,14 +21,16 @@ describe('shouldAutoApply', () => {
   });
 });
 
-describe('isReadingRoute', () => {
-  it('matches the fullscreen reader', () => {
-    expect(isReadingRoute('/read/abc-123')).toBe(true);
+describe('isProtectedWorkflowRoute', () => {
+  it('matches intake, active runs, and plan review', () => {
+    expect(isProtectedWorkflowRoute('/plan/new')).toBe(true);
+    expect(isProtectedWorkflowRoute('/run/run-123')).toBe(true);
+    expect(isProtectedWorkflowRoute('/plans/plan-123')).toBe(true);
   });
 
   it('does not match other routes', () => {
-    for (const path of ['/home', '/library', '/reading-list', '/']) {
-      expect(isReadingRoute(path)).toBe(false);
+    for (const path of ['/demo', '/evaluation', '/about', '/']) {
+      expect(isProtectedWorkflowRoute(path)).toBe(false);
     }
   });
 });

@@ -9,23 +9,23 @@
 export interface UpdateContext {
   /** The app was hidden and has just become visible again. */
   resumedFromBackground: boolean;
-  /** The fullscreen reader owns the screen. */
-  isReading: boolean;
+  /** A goal, run, approval, or recovery workflow owns the screen. */
+  isProtectedWorkflow: boolean;
   /** A field holds text the user has not submitted. */
   hasUnsavedText: boolean;
 }
 
 export function shouldAutoApply({
   resumedFromBackground,
-  isReading,
+  isProtectedWorkflow,
   hasUnsavedText,
 }: UpdateContext): boolean {
-  return resumedFromBackground && !isReading && !hasUnsavedText;
+  return resumedFromBackground && !isProtectedWorkflow && !hasUnsavedText;
 }
 
-/** The fullscreen reader route (`/read/:userBookId`). */
-export function isReadingRoute(pathname: string): boolean {
-  return pathname.startsWith('/read/');
+/** Routes where a reload could obscure an active decision or locally stored draft. */
+export function isProtectedWorkflowRoute(pathname: string): boolean {
+  return pathname === '/plan/new' || pathname.startsWith('/run/') || pathname.startsWith('/plans/');
 }
 
 // Controls whose value is state, not typing — losing these costs the user nothing.

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useRegisterSW } from './registerSW';
-import { hasUnsavedText, isReadingRoute, shouldAutoApply } from './updatePolicy';
+import { hasUnsavedText, isProtectedWorkflowRoute, shouldAutoApply } from './updatePolicy';
 
 /** A silent refresh still reads as "on resume" for this long after one. */
 const RESUME_GRACE_MS = 60_000;
@@ -64,7 +64,7 @@ export function useAppUpdate(): AppUpdate {
 
     const auto = shouldAutoApply({
       resumedFromBackground: Date.now() - lastResumeAtRef.current < RESUME_GRACE_MS,
-      isReading: isReadingRoute(window.location.pathname),
+      isProtectedWorkflow: isProtectedWorkflowRoute(window.location.pathname),
       hasUnsavedText: hasUnsavedText(),
     });
 

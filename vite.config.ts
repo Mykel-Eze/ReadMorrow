@@ -12,7 +12,7 @@ export default defineConfig({
     manifest: {
       name: 'ReadMorrow - A plan for the pages ahead.', short_name: 'ReadMorrow',
       description: 'A local-first, verifiable reading-planning agent.',
-      theme_color: '#152820', background_color: '#152820', display: 'standalone',
+      theme_color: '#0C1930', background_color: '#0C1930', display: 'standalone',
       orientation: 'portrait', start_url: '/', scope: '/', categories: ['education', 'productivity', 'books'],
       icons: [
         { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
