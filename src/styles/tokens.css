@@ -7,40 +7,40 @@
 :root,
 [data-theme='dark'] {
   /* Brand palette */
-  --color-ink: 22 41 31; /* #16291F Ink Forest */
-  --color-evergreen: 39 74 59; /* #274A3B Evergreen */
-  --color-sage: 140 154 124; /* #8C9A7C Sage */
-  --color-sage-light: 167 181 154; /* #A7B59A */
-  --color-sage-mist: 201 210 189; /* #C9D2BD */
-  --color-saffron: 224 162 62; /* #E0A23E Saffron */
-  --color-terracotta: 194 96 60; /* #C2603C Terracotta */
-  --color-parchment: 244 237 223; /* #F4EDDF Parchment */
-  --color-parchment-warm: 251 246 236; /* #FBF6EC */
-  --color-danger: 194 69 47; /* #C2452F */
+  --color-ink: 12 25 48; /* #0C1930 midnight ink */
+  --color-evergreen: 24 47 78; /* compatibility alias: deep route blue */
+  --color-sage: 82 202 174; /* checkpoint mint */
+  --color-sage-light: 171 202 213;
+  --color-sage-mist: 216 239 235;
+  --color-saffron: 91 228 192; /* luminous route */
+  --color-terracotta: 242 150 75; /* deadline orange */
+  --color-parchment: 240 247 247; /* #F0F7F7 cloud paper */
+  --color-parchment-warm: 250 253 252;
+  --color-danger: 232 91 92;
 
   /* Semantic — dark (forest) is the default theme */
   --bg: var(--color-ink);
-  --surface: var(--color-evergreen);
-  --surface-2: 30 58 45; /* #1E3A2D between ink & evergreen */
-  --border: 58 76 64; /* hairline on dark */
+  --surface: 20 39 68;
+  --surface-2: 29 53 88;
+  --border: 47 72 105;
   --text: var(--color-parchment);
-  --text-muted: var(--color-sage-light);
+  --text-muted: 169 191 207;
   --text-on-light: var(--color-ink);
 
   /* On the dark forest theme the primary action inverts to parchment so it
      always reads above evergreen surfaces (saffron stays reward-only). */
-  --primary: var(--color-parchment);
-  --primary-fg: var(--color-ink);
+  --primary: 79 111 255;
+  --primary-fg: 255 255 255;
   --accent: var(--color-saffron);
-  --accent-fg: 58 42 14; /* #3A2A0E deep brown for text on saffron */
+  --accent-fg: var(--color-ink);
   --accent-warm: var(--color-terracotta);
   --success: var(--color-sage);
   --warning: var(--color-saffron);
   --danger: var(--color-danger);
 
   /* Form fields — recessed below the surface for visible affordance */
-  --field: 17 32 24; /* just below ink */
-  --field-border: 74 96 82; /* #4A6052 */
+  --field: 8 20 41;
+  --field-border: 62 87 121;
 
   /* Logo page strokes: parchment on dark, evergreen on light (brand guide) */
   --logo-page: var(--color-parchment);
@@ -50,23 +50,23 @@
 
 [data-theme='light'] {
   /* Semantic — light (parchment) reading-friendly theme */
-  --bg: var(--color-parchment);
+  --bg: 236 245 246;
   --surface: var(--color-parchment-warm);
-  --surface-2: 234 226 210; /* #EAE2D2 */
-  --border: 220 210 188; /* hairline on light */
+  --surface-2: 219 235 237;
+  --border: 190 213 218;
   --text: var(--color-ink);
-  --text-muted: 74 84 64; /* #4A5440 */
+  --text-muted: 71 91 110;
   --text-on-light: var(--color-ink);
 
-  --primary: var(--color-evergreen);
-  --primary-fg: var(--color-parchment);
+  --primary: 42 75 215;
+  --primary-fg: 255 255 255;
   --accent: var(--color-saffron);
-  --accent-fg: 58 42 14;
+  --accent-fg: var(--color-ink);
   --accent-warm: var(--color-terracotta);
 
   /* Form fields — white cards on parchment (design system) */
   --field: 255 255 255;
-  --field-border: 212 203 184; /* #D4CBB8 */
+  --field-border: 181 205 211;
 
   --logo-page: var(--color-evergreen);
 
