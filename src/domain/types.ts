@@ -58,6 +58,7 @@ export interface GoalAlternative {
 export interface PlanProposal {
   id: string;
   goalId: string;
+  goal: PlanningGoal;
   sessions: PlanSession[];
   issues: VerificationIssue[];
   rationale: string[];

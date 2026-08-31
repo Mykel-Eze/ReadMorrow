@@ -1,4 +1,4 @@
 {
   "id": "case-01-even-short-book", "version": 1, "title": "Short book, even availability", "seed": "seed-01", "challenge": false, "tags": ["first_pass"],
-  "goal": { "id": "goal-01", "readerName": "Nia", "deadline": "2026-09-05", "pacePagesPerHour": 30, "maxSessionMinutes": 60, "items": [{ "id": "item-01", "title": "The Quiet Map", "totalPages": 90, "remainingPages": 90, "difficulty": "standard", "required": true }], "availability": [{ "date": "2026-09-01", "minutes": 45 }, { "date": "2026-09-02", "minutes": 45 }, { "date": "2026-09-03", "minutes": 45 }, { "date": "2026-09-04", "minutes": 45 }], "blackoutDates": [] }
+  "goal": { "id": "goal-01", "readerName": "Nia", "deadline": "2026-09-05", "pacePagesPerHour": 30, "maxSessionMinutes": 60, "items": [{ "id": "item-01", "title": "The Quiet Map", "totalPages": 90, "remainingPages": 90, "difficulty": "standard", "required": true }], "availability": [{ "date": "2026-09-01", "minutes": 50 }, { "date": "2026-09-02", "minutes": 45 }, { "date": "2026-09-03", "minutes": 45 }, { "date": "2026-09-04", "minutes": 45 }], "blackoutDates": [] }
 }
